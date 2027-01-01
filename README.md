@@ -27,7 +27,7 @@
 | Styling         | Tailwind CSS          |
 | Server State    | TanStack Query        |
 | Client State    | Zustand               |
-| Routing         | React Router          |
+| Routing         | TanStack Router       |
 | HTTP Client     | Axios                 |
 | Package Manager | pnpm                  |
 | Collaboration   | GitHub, Figma, Notion |

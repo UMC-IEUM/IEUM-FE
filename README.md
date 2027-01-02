@@ -19,34 +19,34 @@
 
 ## 🛠️ Tech Stack
 
-| Category | Technology |
-| --- | --- |
-| Framework | React |
-| Language | TypeScript |
-| Build Tool | Vite |
-| Styling | Tailwind CSS |
-| Server State | TanStack Query |
-| Client State | Zustand |
-| Routing | React Router |
-| HTTP Client | Axios |
-| Package Manager | pnpm |
-| Collaboration | GitHub, Figma, Notion |
+| Category        | Technology            |
+| --------------- | --------------------- |
+| Framework       | React                 |
+| Language        | TypeScript            |
+| Build Tool      | Vite                  |
+| Styling         | Tailwind CSS          |
+| Server State    | TanStack Query        |
+| Client State    | Zustand               |
+| Routing         | TanStack Router       |
+| HTTP Client     | Axios                 |
+| Package Manager | pnpm                  |
+| Collaboration   | GitHub, Figma, Notion |
 
 ※ 기술 스택은 개발 진행 및 팀 내 협의에 따라 변경될 수 있습니다.
 
 ## 🌿 Branch Strategy
 
-| Branch | Description |
-| --- | --- |
-| main | 최종 배포 및 안정적인 서비스 운영 |
-| develop | 개발 기능 통합 및 테스트 |
-| feat/* | 새로운 기능 개발 |
-| fix/* | 버그 수정 |
-| refactor/* | 코드 리팩토링 |
-| chore/* | 개발 환경 및 설정 변경 |
-| docs/* | 문서 작성 및 수정 |
-| style/* | 코드 스타일 및 UI 스타일 수정 |
-| hotfix/* | 긴급 오류 수정 |
+| Branch     | Description                       |
+| ---------- | --------------------------------- |
+| main       | 최종 배포 및 안정적인 서비스 운영 |
+| develop    | 개발 기능 통합 및 테스트          |
+| feat/*     | 새로운 기능 개발                  |
+| fix/*      | 버그 수정                         |
+| refactor/* | 코드 리팩토링                     |
+| chore/*    | 개발 환경 및 설정 변경            |
+| docs/*     | 문서 작성 및 수정                 |
+| style/*    | 코드 스타일 및 UI 스타일 수정     |
+| hotfix/*   | 긴급 오류 수정                    |
 
 ### 브랜치 네이밍 규칙
 
@@ -84,15 +84,15 @@
 - 메시지 마지막에 마침표를 붙이지 않습니다.
 - 하나의 커밋에는 가능한 한 하나의 작업 단위를 포함합니다.
 
-| Type | Description |
-| --- | --- |
-| Feat | 새로운 기능 추가 |
-| Fix | 버그 수정 |
-| Chore | 환경 설정 및 패키지 관리 |
-| Refactor | 코드 리팩토링 |
-| Docs | 문서 작성 및 수정 |
-| Style | 코드 스타일 및 UI 스타일 수정 |
-| Hotfix | 긴급 오류 수정 |
+| Type     | Description                   |
+| -------- | ----------------------------- |
+| Feat     | 새로운 기능 추가              |
+| Fix      | 버그 수정                     |
+| Chore    | 환경 설정 및 패키지 관리      |
+| Refactor | 코드 리팩토링                 |
+| Docs     | 문서 작성 및 수정             |
+| Style    | 코드 스타일 및 UI 스타일 수정 |
+| Hotfix   | 긴급 오류 수정                |
 
 **Example**
 
